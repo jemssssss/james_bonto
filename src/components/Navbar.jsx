@@ -11,14 +11,14 @@ export function Navbar({ items, activeSection, scrollProgress }) {
         <div className="section-shell glass-panel ghost-border flex flex-col gap-4 py-4 lg:flex-row lg:items-center lg:justify-between">
           <div className="flex items-center justify-between gap-6">
             <a href="#hero" className="font-black uppercase tracking-tight text-onSurface">
-              L. BONTO
+              J. BONTO
             </a>
             <a
-              href="./resume.pdf"
+              href="./Curriculum_Vitae.pdf"
               download
               className="bg-primaryContainer px-4 py-3 font-mono text-[11px] font-bold uppercase tracking-[0.24em] text-onPrimary transition duration-300 ease-expo hover:translate-x-[2px] hover:translate-y-[-2px] hover:bg-primary"
             >
-              Resume
+              Curriculum Vitae
             </a>
           </div>
           <div className="flex items-center gap-6 overflow-x-auto pb-1">

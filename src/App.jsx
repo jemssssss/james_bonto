@@ -20,12 +20,36 @@ const sectionItems = [
 const sectionIds = sectionItems.map((item) => item.id)
 
 const skills = [
+  { title: 'Web Development', code: 'WEB', items: ['React', 'Bun', 'Tailwind CSS', 'Vite', 'Responsive UI', 'Performance Tuning'] },
   { title: 'Embedded Systems', code: 'EMB', items: ['PIC32', 'Arduino', 'STM32', 'Firmware C++', 'PCB Design'] },
-  { title: 'Web Development', code: 'WEB', items: ['React', 'Tailwind CSS', 'Vite', 'Responsive UI', 'Performance Tuning'] },
-  { title: 'Tools', code: 'OPS', items: ['MATLAB', 'VS Code', 'KiCad', 'LTspice', 'Git', 'Sony VEGAS Pro'] },
+  { title: 'Tools', code: 'OPS', items: ['MATLAB', 'VS Code', 'KiCad', 'LTspice', 'OpenCV', 'Git'] },
 ]
 
 const projects = [
+  {
+    title: 'Space Data Dashboard (SDD) Flood Trigger',
+    category: 'Web Development',
+    description:
+      'Web-based rainfall visualization dashboard prototype for an event-aware flood map trigger system.',
+    longDescription:
+      "A prototype flood trigger system for the space data dashboard of the Philippine Space Agency (PhilSA), using retrieved rainfall data from PAGASA National Hydro-Met Observing Network (PANaHON), European Centre for Medium-Range Weather Forecasts (ECWMF), and NASA's Global Precipitation Measurement Mission (GPM).",
+    stack: ['React', 'Django', 'REST APIs', 'Tailwind CSS', 'Git', 'QGIS'],
+    link: 'https://github.com/jemssssss/sdd-flood-trigger',
+    image:
+      `${import.meta.env.BASE_URL}images/sdd.png`,
+  },
+  {
+    title: 'Vehicle Detection and Tracking in Low-Light Conditions',
+    category: 'Deep Learning',
+    description:
+      'Vehicle detection and tracking pipeline optimized for local Philippine vehicles under nighttime conditions.',
+    longDescription:
+      'An integrated deep learning pipeline tailored for vehicle detection and tracking within the challenging nighttime urban environments of the Philippines, using a combination of Zero-DCE, YOLOv8m, and BoT-SORT. Each deep learning model was trained and fine-tuned using over 15,000+ images of local Philippine vehicle datasets.',
+    stack: ['Deep Learning', 'Image and Video Processing', 'Python', 'OpenCV', 'Research and Development'],
+    link: 'https://drive.google.com/file/d/1EHC53OvSRZaHb0T_T6y16ESkxZ8LwR4P/view',
+    image:
+      `${import.meta.env.BASE_URL}images/thesis.png`,
+  },
   {
     title: 'Can Satellite (CanSat) for Air Quality Monitoring',
     category: 'Embedded Systems',
@@ -34,51 +58,32 @@ const projects = [
     longDescription:
       'A modular PIC32 platform that ingests sensor data, validates packets locally, and relays telemetry via I2C and UART for dashboard consumption. The system is designed around uptime, fast diagnostics, and maintainable firmware boundaries.',
     stack: ['PIC32', 'I2C', 'UART', 'C++', 'Telemetry'],
-    link: '#projects',
+    link: 'https://drive.google.com/file/d/1Rb1BOEr95z-gcnBs8LJaZber5AUDCXcD/view',
     image:
       `${import.meta.env.BASE_URL}images/cansat.png`,
-  },
-  {
-    title: 'UP CAPES Jobfair 2026 Handbook Dashboard',
-    category: 'Web Development',
-    description:
-      "Information interface built for UP Diliman engineering students as their guide for our organization's flagship event.",
-    longDescription:
-      'A frontend-first job fair portal with an interactive resume, concise guides, and event highlights. Multiple pages and routes were individually designed to fit the needs of the students to aid them in their career-finding journey.',
-    stack: ['React', 'Tailwind', 'Vite', 'UX Systems'],
-    link: '#projects',
-    image:
-      `${import.meta.env.BASE_URL}images/jf2026.png`,
-  },
-  {
-    title: 'Precision Amplifier',
-    category: 'Analog Electronics',
-    description:
-      'High frequency power amplifier concept focused on efficiency, signal integrity, and serviceable board layout.',
-    longDescription:
-      'An analog design exercise utilizing cascaded amplifier designs, balancing stability and power gain. The work combines schematic iteration, component tradeoff review, and enclosure-aware board planning for real deployment constraints.',
-    stack: ['Analog', 'PCB', 'Simulating', 'Prototyping'],
-    link: '#projects',
-    image:
-      `${import.meta.env.BASE_URL}images/amplifier.png`,
   },
 ]
 
 const experience = [
   {
-    year: '2025 - Present',
-    role: 'UP CAPES Web Development Associate',
-    summary: "Responsible for the development and maintenance of the CAPES Portal, the organization's main website.",
+    year: 'Oct 2026 - Present',
+    role: 'UP Engineering Research and Development Foundation Inc. - Technical Assistant',
+    summary: "Assisting on the Geospatial Artificial Intelligence Module (GeoAI) project, a public-facing DRRM chatbot that transforms official weather, flood, and tropical cyclone information into plain-language, source-grounded guidance.",
   },
   {
-    year: '2023 - 2025',
-    role: 'UP Computer Center Student Assistant',
+    year: 'Aug 2026 - Present',
+    role: 'UP Career Assistance Program for Engineering Students - Director for Web Development',
+    summary: "Managing and developing the official portal of the organization, leading a team of six (6) associate web developers and delegating tasks related to full-stack development.",
+  },
+  {
+    year: 'Jun 2026 - Aug 2026',
+    role: 'Philippine Space Agency - Associate',
+    summary: 'Interned as a web developer and deployed a web-based rainfall visualization dashboard prototype for an event-aware flood map trigger system.',
+  },
+  {
+    year: 'Aug 2023 - Dec 2025',
+    role: 'UP Computer Center - Student Assistant',
     summary: 'Assisting of operations of the Diliman Network (DILNET) Helpdesk, which includes troubleshooting computer network cases and client customer service.',
-  },
-  {
-    year: '2020 - 2021',
-    role: 'School Publication News and Information Head Editor',
-    summary: 'Supervised and led the editing of contents of news and information articles being published.',
   },
 ]
 
@@ -132,7 +137,7 @@ function App() {
                 <span className="text-primaryContainer">Bonto</span>
               </h1>
               <p className="section-copy mt-6 text-base leading-8 text-onSurfaceVariant sm:text-xl">
-                Electronics Engineering student focused on embedded systems, technical interfaces, and digital products that feel as precise as the hardware behind them.
+                Graduating Electronics Engineering student focused on web development,embedded systems, and technical interfaces that feel as precise as the technology behind them.
               </p>
               <div className="mt-10 flex flex-wrap gap-4">
                 <a
@@ -142,11 +147,11 @@ function App() {
                   View Projects
                 </a>
                 <a
-                  href="./resume.pdf"
+                  href="./Curriculum_Vitae.pdf"
                   download
                   className="ghost-border bg-transparent px-6 py-4 font-mono text-[11px] font-bold uppercase tracking-[0.24em] text-onSurface transition duration-300 ease-expo hover:bg-surfaceHigh"
                 >
-                  Download Resume
+                  Download Curriculum Vitae
                 </a>
               </div>
             </div>
@@ -343,13 +348,13 @@ function App() {
                 GitHub Profile
               </a>
             </div>
-            <div id="resume" className="reveal mx-auto mt-10 flex max-w-4xl justify-center" data-reveal>
+            <div id="cv" className="reveal mx-auto mt-10 flex max-w-4xl justify-center" data-reveal>
               <a
-                href="./resume.pdf"
+                href="./Curriculum_Vitae.pdf"
                 download
                 className="bg-primaryContainer px-6 py-4 font-mono text-[11px] font-bold uppercase tracking-[0.24em] text-onPrimary transition duration-300 ease-expo hover:translate-x-[2px] hover:translate-y-[-2px] hover:bg-primary"
               >
-                Download Resume PDF
+                Download Curriculum Vitae PDF
               </a>
             </div>
           </div>
